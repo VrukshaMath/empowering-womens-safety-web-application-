@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoey - Personal Safety Assistant</title>
+    <link rel="stylesheet" href="style.css">
+        
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <div class="controls-container">
+            <div class="header">
+                <img src="aura-logo.png" alt="Aura Logo" class="app-logo"> 
+                <h2>Empowering women safety</h2>
+                <p>Your AI co-pilot for navigating confidently.</p> 
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="start-location" placeholder="Enter Start Location">
+                <input type="text" id="end-location" placeholder="Enter Destination">
+            </div>
+
+            <div class="button-group">
+                <button id="btn-get-routes" class="btn btn-action">Find Safe Route</button>
+                <button id="btn-find-zones" class="btn btn-alert">Find Safety Now</button>
+            </div>
+
+            <div id="route-info-box" class="info-card" style="display: none;"> 
+                <h4>Route Options</h4>
+                <div id="fastest-route-info" class="route-info fastest"></div>
+                <div id="safest-route-info" class="route-info safest"></div>
+            </div>
+
+            <div id="companion-box" class="companion-card"> 
+                <h4>Virtual Companion</h4>
+                <button id="btn-companion" class="btn btn-companion">
+                    Start "Walk With Me"
+                </button>
+                <p id="companion-status" class="companion-status">Not active.</p> 
+            </div>
+
+        </div>
+
+        <div id="map">
+            
+            <iframe 
+                id="map-iframe"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.5665863327!2d77.46612543981884!3d12.95445953537722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1715876535552!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+                        
+            <div id="map-overlay"></div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
